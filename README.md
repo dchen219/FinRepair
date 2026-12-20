@@ -1,4 +1,4 @@
-# FinRepair
+# FinRepair-Financial Tool-use Agent Post-training
 
 **Verifiable-reward RL for a multi-turn financial tool-use agent.** Qwen3-8B learns to navigate a company filing, read
 tables, calculate and cite evidence. It is trained with LoRA SFT and then with online multi-turn GRPO, whose reward comes
