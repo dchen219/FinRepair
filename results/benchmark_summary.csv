@@ -1,0 +1,5 @@
+model,training,starts_from,metric,evaluation_set,set_role,training_seeds,episodes,verified,verified_pct,context_limit,context_limit_pct,submitted,submitted_pct,status
+M0,Base Qwen3-8B,-,VERIFIED (identity grader t2-grader-vnext-2.1),E2 (44 tasks x 3 rollouts; 8 companies),exposed development set,-,132,9,6.82,20,15.15,82,62.12,exploratory
+M2s11,Clean Tool-Use SFT (LoRA),M0,VERIFIED (identity grader t2-grader-vnext-2.1),E2 (44 tasks x 3 rollouts; 8 companies),exposed development set,1,132,45,34.09,33,25.00,83,62.88,exploratory
+R1,Outcome-only GRPO,M2s11,VERIFIED (identity grader t2-grader-vnext-2.1),E2 (44 tasks x 3 rollouts; 8 companies),exposed development set,1,132,64,48.48,3,2.27,120,90.91,exploratory
+R2,Outcome + Grounding GRPO,M2s11,VERIFIED (identity grader t2-grader-vnext-2.1),E2 (44 tasks x 3 rollouts; 8 companies),exposed development set,1,132,60,45.45,3,2.27,123,93.18,exploratory

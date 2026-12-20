@@ -1,0 +1,80 @@
+{
+ "what": "LoRA SFT of the reported adapter M2s11 (run M2, seed 11).  Values as used; data files are not part of this repository.",
+ "base_model": {
+  "id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "quantization": "NF4 double quant, prequantized checkpoint, bfloat16 compute",
+  "enable_thinking": false
+ },
+ "lora": {
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0,
+  "bias": "none",
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "trainable_parameters": "about 21.8 M (504 LoRA tensors)"
+ },
+ "optimizer": {
+  "name": "AdamW",
+  "lr": 0.0002,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0
+ },
+ "scheduler": {
+  "name": "constant",
+  "warmup_steps": 0
+ },
+ "batch": {
+  "micro_batch_examples": 1,
+  "grad_accum": 4,
+  "loss": "per example: mean cross entropy over its supervised tokens; per step: mean over its 4 examples"
+ },
+ "epochs": 3,
+ "seeds": [
+  11,
+  22,
+  33
+ ],
+ "checkpoint_selection": "last step only; no evaluation-based selection or early stopping",
+ "max_len": 16384,
+ "truncation": "never: an example longer than max_len stops the run",
+ "gradient_checkpointing": "non-reentrant",
+ "loss_logits": "computed only at supervised positions, so the full-vocabulary logits are never materialised for the prompt",
+ "determinism": {
+  "torch.use_deterministic_algorithms": "True, warn_only=False; cuDNN deterministic, no benchmark",
+  "attention": "SDPA EFFICIENT_ATTENTION only, no fallback",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "lora_init": "torch.manual_seed(seed) immediately before get_peft_model",
+  "note": "the strict settings of the reported M2s11 run; the earlier formal configuration used warn_only and the default SDPA backend"
+ },
+ "checkpoint": {
+  "every_steps": 50,
+  "contents": "LoRA tensors, optimizer and scheduler state, python/torch/CUDA RNG states, step, data order",
+  "integrity": "written to a temporary directory, sha256 manifest, then renamed; resume verifies the manifest, the config hash and the data hash"
+ },
+ "data": {
+  "label_mode": "full (all assistant tokens of the executed turn); M1 control: format-only",
+  "examples": 1107,
+  "tasks": 215,
+  "companies": 21,
+  "supervised_tokens_per_epoch": 53748,
+  "tokens_per_epoch": 4312899,
+  "longest_example": 9199,
+  "optimizer_steps": 831,
+  "steps_per_epoch": 277
+ },
+ "hardware": "one 48 GB GPU, CUDA memory fraction 0.85"
+}

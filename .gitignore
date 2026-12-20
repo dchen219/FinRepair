@@ -1,0 +1,57 @@
+# Model weights, adapters and checkpoints (never committed)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.ckpt
+*.onnx
+checkpoints/
+step_*/
+.tmp_step_*/
+adapters/
+models/
+
+# Data: private filings, task inventories, episodes and evaluation outputs
+data/
+datasets/
+runs/
+outputs/
+*.jsonl
+*.parquet
+*.arrow
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+secrets*
+credentials*
+*.token
+.netrc
+
+# Caches, logs and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+*.log
+logs/
+wandb/
+nohup.out
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

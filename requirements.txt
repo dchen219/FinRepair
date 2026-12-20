@@ -1,0 +1,15 @@
+# Python 3.12.  Versions of the original training runs; the CPU tests were run with torch 2.16.0+cpu and the rest as listed.
+# Agent runtime, tools and graders (tests/test_tools.py, test_navigation.py, test_grading.py, test_rewards.py, test_compare.py)
+jsonschema==4.26.0
+numpy==2.5.5
+pytest==9.2.0
+# Training (src/training) and its CPU tests (tests/test_training.py)
+torch==2.14.1          # original runs: 2.14.1+cu130 on one 48 GB GPU
+transformers==5.3.0
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+# Only for the 4-bit base model on a GPU (not needed for the CPU tests)
+# bitsandbytes==0.50.2
+# Only for the HTTP backends in src/agent/backends.py
+# httpx==0.29.0

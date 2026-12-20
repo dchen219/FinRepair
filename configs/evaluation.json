@@ -1,0 +1,13 @@
+{
+ "what": "Evaluation harness of the reported E2 results (identical for all four models)",
+ "set": {"name": "E2", "tasks": 44, "companies": 8, "rollouts_per_task": 3, "episodes": 132, "role": "exposed development set; exploratory; no task or company of E2 is in SFT or GRPO training"},
+ "harness": {"prompt": "m0v2-nav-v1", "tools": "finrepair-tools-v1+m0v2-nav-v1", "max_steps": 10, "max_new_tokens": 512, "context_tokens": 10000, "max_consecutive_no_tool": 2, "one_tool_call_per_turn": true, "thinking": false},
+ "decoding": [
+  {"rollout": 0, "seed": 0, "sampling": null},
+  {"rollout": 1, "seed": 1, "sampling": {"do_sample": true, "temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0.0}},
+  {"rollout": 2, "seed": 2, "sampling": {"do_sample": true, "temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0.0}}],
+ "seeding": "before each episode: transformers.set_seed(episode seed of the evaluation plan); the plan fixes one seed per (task, rollout)",
+ "scoring": {"verdict": "evaluation.verdict.assess with rules='v2.1' (grader version t2-grader-vnext-2.1)", "VERIFIED": "answer right, calculation proven by the filing's identities, cited rows exactly the rows used",
+  "context_limit": "a prompt over 10,000 tokens ends the episode; it counts as not VERIFIED"},
+ "statistics": {"interval": "percentile paired bootstrap over the 44 tasks, 10,000 resamples, task value = mean over 3 rollouts", "sensitivity": "company-cluster bootstrap", "code": "evaluation/compare.py"}
+}
