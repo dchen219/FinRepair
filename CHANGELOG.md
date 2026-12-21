@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- Results report (`report/README.md`) in nine sections: objective, architecture, training, training dynamics,
+  evaluation protocol, E2 results, failure analysis, reward analysis, limitations.
+- Figures (`figures/`): SFT and GRPO training dynamics, E2 diagnostics, and five architecture diagrams. All are drawn
+  by `figures/make_figures.py` from `results/`.
+- Aggregate result tables (`results/`) exported from the private archive by `scripts/export_results.py`, with
+  cross-checks (`results/export_checks.json`) and a provenance file (`results/PROVENANCE.md`) that lists missing records.
+- Release audit script (`scripts/release_audit.py`).
+- Paired-difference intervals as data (`results/paired_differences.csv`).
+
 ## v0.1.0 — Research Preview
 
 First public snapshot of FinRepair, curated from the private research archive for dissemination.

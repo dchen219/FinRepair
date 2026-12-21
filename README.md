@@ -23,6 +23,8 @@ E2 development set: 44 held-out-company tasks × 3 rollouts = 132 episodes per m
 | Outcome-only GRPO | **48.48%** | **2.3%** |
 | Outcome + Grounding GRPO | 45.45% | 2.3% |
 
+![How each E2 episode ended, by model](figures/episode_outcomes.png)
+
 - Outcome-only GRPO over SFT: **+14.39 pp**, 95% task-cluster bootstrap CI [+1.52, +27.27].
 - **ContextLimit failures fell from 25.0% (SFT) to 2.3% (outcome-only GRPO).** Most of the gain comes from the agent
   finishing within its context budget: accuracy among submitted episodes stayed flat (54.2% vs 53.3%).
@@ -31,6 +33,8 @@ E2 development set: 44 held-out-company tasks × 3 rollouts = 132 episodes per m
 These are **exploratory** results. E2 is an exposed development set, each model has a single training seed, and VERIFIED
 is a conservative lower bound (the grader accepted 0 of 10,131 wrong trajectories but rejects some valid alternative
 routes). Details and caveats: [docs/evaluation.md](docs/evaluation.md). Per-model counts: [results/benchmark_summary.csv](results/benchmark_summary.csv).
+The **[results report](report/README.md)** has the architecture diagrams, training dynamics, E2 diagnostics and reward
+analysis. Figures are in [figures/](figures/); their source tables and provenance are in [results/](results/PROVENANCE.md).
 
 No E3 result is reported here. E3 is a planned future evaluation that will be run in the private research environment.
 The E2 numbers above should not be read as E3 or as confirmatory results.

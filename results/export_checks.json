@@ -1,0 +1,44 @@
+{
+ "sft": {
+  "steps": 831,
+  "sessions": 3,
+  "resume_replay_rows_dropped": 10,
+  "resume_replays_bitwise_equal": true,
+  "steps_per_epoch": 277,
+  "epochs": 3,
+  "validation_loss_recorded": false,
+  "learning_rate_logged": false
+ },
+ "grpo_R1": {
+  "iterations": 32,
+  "updates": 30,
+  "iterations_without_update": [
+   28,
+   29
+  ],
+  "rollouts": 512,
+  "reward_mean_matches_rollout_rewards": true
+ },
+ "grpo_R2": {
+  "iterations": 31,
+  "updates": 30,
+  "iterations_without_update": [
+   23
+  ],
+  "rollouts": 496,
+  "reward_mean_matches_rollout_rewards": true,
+  "reward_equals_outcome_plus_half_g": true
+ },
+ "grpo_task_schedule": {
+  "iterations_compared": 31,
+  "iterations_with_identical_task_set": 31
+ },
+ "e2_context_limit_vs_submission": {
+  "episodes_context_limit_and_submitted": 0,
+  "termination_of_context_limit_episodes": {
+   "backend_error": 59
+  },
+  "context_limit_among_backend_error": "59/59"
+ },
+ "e2_counts_match_stored": true
+}

@@ -13,3 +13,5 @@ safetensors==0.8.0
 # bitsandbytes==0.50.2
 # Only for the HTTP backends in src/agent/backends.py
 # httpx==0.29.0
+# Only for redrawing the result figures (figures/make_figures.py)
+# matplotlib==3.10.8

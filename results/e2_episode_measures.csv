@@ -1,0 +1,61 @@
+model,measure,count,denominator,source
+M0,verified,9,132,recomputed from episode verdicts
+M0,frozen_end_to_end,3,132,recomputed from episode verdicts
+M0,answer_correct,10,132,recomputed from episode verdicts
+M0,submitted,82,132,recomputed from episode verdicts
+M0,context_limit,20,132,recomputed from episode verdicts
+M0,max_steps,28,132,recomputed from episode verdicts
+M0,no_tool_call,2,132,recomputed from episode verdicts
+M0,verified_given_submitted,9,82,recomputed from episode verdicts
+M0,answer_is_another_withheld_total,19,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M0,episode_with_repeated_identical_call,64,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M0,invalid_operands,61,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M0,invalid_operands_given_submitted,61,82,stored E2 failure diagnostics (evaluation/failures.py codes)
+M0,n_repeated_calls,174,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M0,reference_table_not_read,73,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M0,some_reference_lines_missing,30,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,verified,45,132,recomputed from episode verdicts
+M2s11,frozen_end_to_end,32,132,recomputed from episode verdicts
+M2s11,answer_correct,45,132,recomputed from episode verdicts
+M2s11,submitted,83,132,recomputed from episode verdicts
+M2s11,context_limit,33,132,recomputed from episode verdicts
+M2s11,max_steps,16,132,recomputed from episode verdicts
+M2s11,no_tool_call,0,132,recomputed from episode verdicts
+M2s11,verified_given_submitted,45,83,recomputed from episode verdicts
+M2s11,answer_is_another_withheld_total,2,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,episode_with_repeated_identical_call,44,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,invalid_operands,36,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,invalid_operands_given_submitted,36,83,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,n_repeated_calls,147,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,reference_table_not_read,46,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+M2s11,some_reference_lines_missing,13,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,verified,64,132,recomputed from episode verdicts
+R1,frozen_end_to_end,45,132,recomputed from episode verdicts
+R1,answer_correct,64,132,recomputed from episode verdicts
+R1,submitted,120,132,recomputed from episode verdicts
+R1,context_limit,3,132,recomputed from episode verdicts
+R1,max_steps,9,132,recomputed from episode verdicts
+R1,no_tool_call,0,132,recomputed from episode verdicts
+R1,verified_given_submitted,64,120,recomputed from episode verdicts
+R1,answer_is_another_withheld_total,0,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,episode_with_repeated_identical_call,23,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,invalid_operands,56,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,invalid_operands_given_submitted,56,120,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,n_repeated_calls,61,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,reference_table_not_read,44,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R1,some_reference_lines_missing,36,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,verified,60,132,recomputed from episode verdicts
+R2,frozen_end_to_end,46,132,recomputed from episode verdicts
+R2,answer_correct,61,132,recomputed from episode verdicts
+R2,submitted,123,132,recomputed from episode verdicts
+R2,context_limit,3,132,recomputed from episode verdicts
+R2,max_steps,6,132,recomputed from episode verdicts
+R2,no_tool_call,0,132,recomputed from episode verdicts
+R2,verified_given_submitted,60,123,recomputed from episode verdicts
+R2,answer_is_another_withheld_total,9,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,episode_with_repeated_identical_call,17,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,invalid_operands,62,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,invalid_operands_given_submitted,62,123,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,n_repeated_calls,46,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,reference_table_not_read,41,132,stored E2 failure diagnostics (evaluation/failures.py codes)
+R2,some_reference_lines_missing,48,132,stored E2 failure diagnostics (evaluation/failures.py codes)

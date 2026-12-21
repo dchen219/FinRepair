@@ -1,0 +1,6 @@
+comparison,model_a,model_b,metric,evaluation_set,diff_pp,ci_low_pp,ci_high_pp,interval,resamples,status
+Clean Tool-Use SFT - Base Qwen3-8B,M2s11,M0,VERIFIED,E2,+27.27,+15.15,+40.91,95% percentile task-cluster bootstrap (evaluation/compare.py),10000,exploratory
+Outcome-only GRPO - Clean Tool-Use SFT,R1,M2s11,VERIFIED,E2,+14.39,+1.52,+27.27,95% percentile task-cluster bootstrap,10000,exploratory
+Outcome + Grounding GRPO - Clean Tool-Use SFT,R2,M2s11,VERIFIED,E2,+11.36,-1.52,+24.24,95% percentile task-cluster bootstrap,10000,exploratory
+Outcome + Grounding GRPO - Outcome-only GRPO,R2,R1,VERIFIED,E2,-3.03,-12.12,+5.30,95% percentile task-cluster bootstrap,10000,exploratory
+Outcome-only GRPO - Clean Tool-Use SFT,R1,M2s11,ContextLimit,E2,-22.73,-34.85,-11.36,95% percentile task-cluster bootstrap,10000,exploratory
